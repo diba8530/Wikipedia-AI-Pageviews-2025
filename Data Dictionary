@@ -1,0 +1,62 @@
+# Data Dictionary
+
+## Data Overview
+
+This dataset contains pageview counts for the English Wikipedia article on Artificial Intelligence. The analysis covers January 1 through December 31, 2025.
+
+Source: Wikimedia Pageviews API
+
+https://pageviews.wmcloud.org/
+
+## Daily Dataset
+
+File: AI_2025_daily.csv
+
+| Column | Data Type | Description |
+|---|---|---|
+| Date | Date | Date when pageviews were recorded |
+| Artificial intelligence | Integer | Total pageviews recorded on that day |
+
+## Monthly Dataset
+
+File: AI_2025_monthly.csv
+
+| Column | Data Type | Description |
+|---|---|---|
+| Month | Date (YYYY-MM) | Month and year of observation |
+| Views | Integer | Total pageviews for the month |
+| Days | Integer | Number of days in the month |
+| Average daily views | Decimal | Monthly views divided by the number of days |
+| Monthly percent change | Decimal | Percentage change compared to the previous month |
+
+January's percentage change is blank because there is no previous month within the dataset.
+
+## Data Sample
+
+| Date | Artificial intelligence |
+|---|---:|
+| 2025-01-01 | 9447 |
+| 2025-01-02 | 10777 |
+
+## Original Data
+
+The two original CSV exports contain dates and daily pageview counts. They are included in the repository to make the cleaning process reproducible.
+
+## Data Cleaning
+
+- Combined the two original CSV files.
+- Filtered the data to include only dates within 2025.
+- Checked overlapping records and removed duplicate dates.
+- Organized the data chronologically.
+- Combined daily counts into monthly totals.
+- Calculated monthly percentage changes and daily averages.
+
+The cleaned dataset contains 365 daily records and 12 monthly records.
+
+## Privacy and Ethics
+
+The dataset contains publicly available, aggregated pageview counts. No names, usernames, IP addresses, or other personal information were collected.
+
+Records outside 2025 were excluded from the cleaned dataset because they fall outside the research scope. The original exports are retained for transparency.
+
+Pageviews represent visits to an article, not unique individuals.
